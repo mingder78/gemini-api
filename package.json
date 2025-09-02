@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "esbuild-register": "^3.6.0",
+    "permissionless": "^0.2.47",
+    "typescript": "^5.8.3",
+    "viem": "^2.31.4"
+  }
+}
